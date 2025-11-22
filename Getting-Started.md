@@ -1,11 +1,11 @@
-### Installation
+## Installation
 AcadHack is designed to be a standalone application. You do not need to install Python or any libraries to use it.
 
 1.  Go to the **[Releases](../../releases)** page of this repository.
 2.  Download the latest `AcadHack.exe` file.
 3.  Place the file in a folder of your choice (e.g., Desktop).
 
-### First-Time Setup
+## First-Time Setup
 Before you run the automation, you need a Google Gemini API Key. This is the "brain" of the application.
 
 1.  Go to [Google AI Studio](https://aistudio.google.com/).
