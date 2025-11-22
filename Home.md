@@ -1,4 +1,4 @@
-# 🏠 Welcome to the AcadHack Wiki
+## 🏠 Welcome to the AcadHack Wiki
 
 **AcadHack** is an advanced, AI-powered desktop utility designed to automate the process of solving online multiple-choice quizzes on the platform **Acadally**. It leverages Google's Gemini model series to analyze questions (text, images, and complex math) and select the correct answers with human-like precision.
 
