@@ -7,8 +7,8 @@
 ## 📚 Table of Contents
 
 1.  [[Getting Started]]
-    *   [Installation](Getting-Started#Installation)
-    *   [First-Time Setup](Getting-Started#First-TimeSetup)
+    *   [Installation](Getting-Started#installation)
+    *   [First-Time Setup](Getting-Started#first-timesetup)
 2.  [**How to Use**](#-how-to-use)
     *   [The Workflow](#the-workflow)
     *   [Configuration Guide](#configuration-guide)
