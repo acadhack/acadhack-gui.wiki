@@ -7,7 +7,7 @@
 ## 📚 Table of Contents
 
 1.  [[Getting Started]]
-    *   [Installation](#installation)
+    *   [[Getting Started#Installation]]
     *   [First-Time Setup](#first-time-setup)
 2.  [**How to Use**](#-how-to-use)
     *   [The Workflow](#the-workflow)
