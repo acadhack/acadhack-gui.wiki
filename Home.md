@@ -8,7 +8,7 @@
 
 1.  [[Getting Started]]
     *   [Installation](Getting-Started#installation)
-    *   [First-Time Setup](Getting-Started#first-timesetup)
+    *   [First-Time Setup](Getting-Started#first-time-setup)
 2.  [**How to Use**](#-how-to-use)
     *   [The Workflow](#the-workflow)
     *   [Configuration Guide](#configuration-guide)
