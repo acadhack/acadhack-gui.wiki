@@ -1,5 +1,3 @@
-## 🚀 Getting Started
-
 ### Installation
 AcadHack is designed to be a standalone application. You do not need to install Python or any libraries to use it.
 
