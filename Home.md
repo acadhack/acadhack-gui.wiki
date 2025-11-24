@@ -16,7 +16,7 @@
 *   **[Quickstart Guide](Quickstart)**: Get up and running in minutes.
 *   **[Configuration](Configuration)**: Customize the behavior (Stealth, Models, etc.).
 *   **[How It Works](How-It-Works)**: A look under the hood at the automation engine.
-*   **[Advanced Usage](Advanced)**: Developer guide, building from source, and troubleshooting.
+*   **[Advanced Usage](Advanced-Usage)**: Developer guide, building from source, and troubleshooting.
 
 ---
 
