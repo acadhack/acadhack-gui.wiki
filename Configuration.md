@@ -1,0 +1,42 @@
+# Configuration ⚙️
+
+AcadHack is highly configurable to suit different quiz types and user preferences. You can modify these settings directly in the GUI or by editing the `config.json` file.
+
+## General Settings
+
+### Gemini API Key
+*   **Key**: `API_KEY`
+*   **Description**: Your personal authentication key for Google's AI services.
+*   **Required**: Yes.
+
+### Model Name
+*   **Key**: `GEMINI_MODEL_NAME`
+*   **Default**: `gemini-1.5-flash`
+*   **Description**: The specific Gemini model version to use. `flash` is recommended for speed and cost-efficiency, but `pro` can be used for higher accuracy on complex problems.
+
+### Rate Limit
+*   **Key**: `API_RATE_LIMIT_INTERVAL`
+*   **Default**: `0` (seconds)
+*   **Description**: Minimum time to wait between API calls. Useful if you are hitting the free tier rate limits (15 requests/minute).
+
+## Automation Modes
+
+### Stealth Mode 🕵️
+Makes the bot behave more like a human.
+
+*   **Enabled**: Toggles the mode on/off.
+*   **Min Delay**: Minimum seconds to wait before clicking "Next".
+*   **Max Delay**: Maximum seconds to wait before clicking "Next".
+
+### Booster Mode 🚀
+Optimized for Acadally's "Booster" quizzes.
+
+*   **Enabled**: Toggles special handling for Booster DOM elements.
+*   **Effect**:
+    *   Targets different CSS classes for questions and buttons.
+    *   Automatically handles "Concept Aced" popups.
+    *   Prioritizes speed over stealth.
+
+## Theme 🎨
+*   **Options**: `dark` (default), `light`.
+*   **Description**: Controls the visual appearance of the desktop application.
