@@ -20,9 +20,9 @@ AcadHack requires a free API key from Google to function.
 ## 3. Configure AcadHack ⚙️
 
 1.  Double-click `AcadHack.exe` to launch the application.
-2.  On the main screen, look for the **Settings** panel (or click the Settings icon).
+2.  On the main screen, look for the **Configuration** panel.
 3.  Paste your **API Key** into the "Gemini API Key" field.
-4.  (Optional) Adjust other settings like "Stealth Mode" if desired.
+4.  (Optional) Adjust other settings if desired (see next page of wiki to know more about other config options.
 5.  Click **"Save Settings"**.
 
 ## 4. Run the Automation 🏃‍♂️
