@@ -4,7 +4,7 @@ Follow this guide to set up AcadHack and start solving quizzes in minutes.
 
 ## 1. Download the Application 📥
 
-1.  Go to the **[Releases](../../releases)** page of this repository.
+1.  Go to the [**[Releases](../../releases)**](https://github.com/acadhack/acadhack-gui/releases/latest) page of this repository.
 2.  Download the latest `AcadHack.exe` file.
     *   *Note: You may get a warning from Windows Defender because this is an unsigned application. It is safe to proceed by clicking "More Info" > "Run Anyway".*
 
