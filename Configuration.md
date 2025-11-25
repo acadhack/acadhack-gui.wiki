@@ -31,6 +31,8 @@ AcadHack is highly configurable to suit different quiz types and user preference
 > | gemini-2.0-flash | 15 | 4 seconds |
 > | gemini-2.0-flash-lite | 30 | 2 seconds |
 
+> *The above RPM values are from Google AI Studio, and are subject to change.*
+
 > **Note:** The `API_RATE_LIMIT_INTERVAL` setting specifies the minimum delay *between* API requests. Since the total time for each cycle already includes the time taken for the AI model to process the prompt and return an answer (the **latency**), it is often safe to set the interval value slightly lower than the calculated minimum above to optimize solving speed.
 > *For example, if the calculated minimum is 6.0s, and the AI takes 1.5s to answer, you might safely set the interval to 4.0s without exceeding the RPM limit.*
 
