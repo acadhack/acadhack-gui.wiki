@@ -55,7 +55,7 @@ The output file `AcadHack.exe` will be in the `dist/` folder.
 
 ### "Browser disconnected" Error
 *   **Cause**: You closed the Chrome window manually, or it crashed.
-*   **Fix**: Click "Close Browser" in the app, then "Launch Chrome" again.
+*   **Fix**: Click "Close Browser" in the app, then "Launch Browser" again.
 
 ### "Element not clickable"
 *   **Cause**: An overlay (like a "Correct!" popup) is blocking the button.
