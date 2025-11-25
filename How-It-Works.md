@@ -20,8 +20,8 @@ The app uses **Selenium** to "see" the web page.
 
 ### 2. Solve (`gemini_solver.py`)
 The scraped data (text + images) is packaged and sent to **Google Gemini**.
-*   **Multimodal Analysis**: We use the `gemini-1.5-flash` model (configurable), which can process both text and images simultaneously.
-*   **Prompt Engineering**: The model is strictly instructed to analyze the content and return *only* the letter of the correct answer (e.g., "B").
+*   **Multimodal Analysis**: We use the Google Gemini model family (exact model choice is configurable), which can process both text and images simultaneously.
+*   **Prompt Engineering**: The model is strictly instructed to analyze the content and return *only* the letter of the correct answer *(e.g., "B")*.
 
 ### 3. Act (`main.py`)
 Once the answer is received:
@@ -31,11 +31,11 @@ Once the answer is received:
 ## Special Modes
 
 ### Stealth Mode 🥷
-To avoid detection by anti-cheat systems that monitor click speed:
-*   The app introduces a **randomized delay** (e.g., 5-10 seconds) between questions.
-*   This mimics natural human thinking time.
+To avoid detection by teachers who check how much time a student takes in each question *(yes, they can see this)*:
+*   The app introduces a **randomized delay** *(configurable, e.g., 5-10 seconds)* between questions.
+*   This tries to mimic natural human thinking time.
 
 ### Booster Mode 🚀
-"Booster" quizzes on Acadally work differently (often time-based or rapid-fire).
+"Booster" quizzes on Acadally work slightly differently *(on the technical level)*.
 *   The app detects the specific DOM structure of Booster quizzes.
 *   It handles the unique "Next" button logic and popup overlays that appear in this mode.
