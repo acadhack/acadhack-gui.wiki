@@ -22,12 +22,12 @@ AcadHack requires a free API key from Google to function.
 1.  Double-click `AcadHack.exe` to launch the application.
 2.  On the main screen, look for the **Configuration** panel.
 3.  Paste your **API Key** into the "Gemini API Key" field.
-4.  (Optional) Adjust other settings if desired (see next page of wiki to know more about other config options.
+4.  (Optional) Adjust other settings if desired ([Configuration](Configuration)).
 5.  Click **"Save Settings"**.
 
 ## 4. Run the Automation 🏃‍♂️
 
-1.  Click the **"Launch Chrome"** button in the app.
+1.  Click the **"Launch Browser"** button in the app.
     *   This will open a new Chrome window controlled by AcadHack.
 2.  In the opened Chrome window, log in to **Acadally** and navigate to your quiz.
 3.  Once you are on the quiz page (where the question is visible), return to the AcadHack app.
@@ -38,8 +38,9 @@ AcadHack requires a free API key from Google to function.
 *   Send them to Gemini for analysis.
 *   Click the correct answer.
 *   Move to the next question automatically.
+*   Now, just repeat the steps, solve more quizzes, profit!
 
 ## Stopping the App 🛑
 
 *   Click **"Stop Solving"** to pause the automation but keep the browser open.
-*   Click **"Close Browser"** or close the application window to exit completely.
+*   Click **"Close Browser"** or close the Chrome window to exit browser.
