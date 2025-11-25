@@ -18,7 +18,21 @@ AcadHack is highly configurable to suit different quiz types and user preference
 ### Rate Limit
 *   **Key**: `API_RATE_LIMIT_INTERVAL`
 *   **Default**: `2.0` (seconds)
-*   **Description**: Minimum time to wait between API calls. See table below for recommended values.
+*   **Description**: To ensure continuous operation and prevent your API key from being temporarily blocked, you must set the minimum wait interval according to your chosen model's capacity. See table below for recommended values.
+
+> #### API Rate Limits for Gemini Models
+
+> | Model Name | Requests Per Minute (RPM) | Minimum Wait Interval (Calculated) |
+> | :--- | :---: | :---: |
+> | gemini-3-pro | N/A (not specified in API) | N/A |
+> | gemini-2.5-pro | 2 | 30 seconds |
+> | gemini-2.5-flash | 10 | 6 seconds |
+> | gemini-2.5-flash-lite | 15 | 4 seconds |
+> | gemini-2.0-flash | 15 | 4 seconds |
+> | gemini-2.0-flash-lite | 30 | 2 seconds |
+
+> **Note:** The `API_RATE_LIMIT_INTERVAL` setting specifies the minimum delay *between* API requests. Since the total time for each cycle already includes the time taken for the AI model to process the prompt and return an answer (the **latency**), it is often safe to set the interval value slightly lower than the calculated minimum above to optimize solving speed.
+> *For example, if the calculated minimum is 6.0s, and the AI takes 1.5s to answer, you might safely set the interval to 4.0s without exceeding the RPM limit.*
 
 ## Automation Modes
 
