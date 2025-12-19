@@ -11,7 +11,7 @@ AcadHack is highly configurable to suit different quiz types and user preference
 
 ### Model Name
 *   **Key**: `GEMINI_MODEL_NAME`
-*   **Default**: `gemini-2.5-flash`
+*   **Default**: `gemini-3-flash-preview`
 *   **Description**: The specific Gemini model version to use. `flash` is recommended for speed and cost-efficiency, but `pro` can be used for higher accuracy on complex problems.
 *   **Examples**: `gemini-3-pro` (current most powerful), `gemini-2.5-pro`, `gemini-2.5-flash`, `gemini-2.5-flash-lite`, `gemini-2.0-flash-lite`, etc.
 
@@ -24,12 +24,12 @@ AcadHack is highly configurable to suit different quiz types and user preference
 
 > | Model Name | Requests Per Minute (RPM) | Minimum Wait Interval (Calculated) |
 > | :--- | :---: | :---: |
-> | gemini-3-pro | N/A (not specified in API) | N/A |
-> | gemini-2.5-pro | 2 | 30 seconds |
-> | gemini-2.5-flash | 10 | 6 seconds |
-> | gemini-2.5-flash-lite | 15 | 4 seconds |
-> | gemini-2.0-flash | 15 | 4 seconds |
-> | gemini-2.0-flash-lite | 30 | 2 seconds |
+> | gemini-3-pro-preview | N/A | N/A |
+> | gemini-3-flash-preview | 5 | 12 seconds |
+> | gemini-2.5-flash | 5 | 12 seconds |
+> | gemini-2.5-flash-lite-preview-09-2025 | 10 | 6 seconds |
+
+> Some previous models have been deprecated.
 
 > *The above RPM values are from Google AI Studio, and are subject to change.*
 
