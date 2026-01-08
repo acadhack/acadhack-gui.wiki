@@ -45,6 +45,14 @@ Makes the bot behave more like a human. Helps evade detection by taking random t
 *   **Min Delay**: Minimum seconds to wait before clicking "Next".
 *   **Max Delay**: Maximum seconds to wait before clicking "Next".
 
+### Guess Mode 🎲
+Allows the solver to bypass the AI model and provide answers based on a fixed selection or random choice. This is useful for testing, speed-running known content, or conserving API quota.
+
+*   **Enabled**: Toggles Guess Mode on/off.
+*   **Options**:
+    *   **Fixed (A, B, C, D)**: Always selects the specified letter.
+    *   **Random**: Selects a random option for every question.
+
 ### Booster Mode 🚀
 Optimized for Acadally's special "Booster" quizzes.
 
@@ -52,6 +60,8 @@ Optimized for Acadally's special "Booster" quizzes.
 *   **Effect**:
     *   Targets different CSS classes for questions and buttons.
     *   Automatically handles "Concept Aced" popups.
+
+> **⚠️ Warning:** While functional, this mode may exhibit slightly buggy behavior, specifically regarding the UI/UX after submitting a quiz. This is because the platform's Booster quiz interface dynamically shifts depending on performance (low/high accuracy) or submission speed, making consistent automation challenging.
 
 ## Theme 🎨
 *   **Options**: `dark` (default), `light`.
